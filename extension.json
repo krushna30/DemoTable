@@ -1,0 +1,13 @@
+{
+  "widgets": [
+    {
+      "id": "jira-table-widget",
+      "title": "JIRA Tickets",
+      "iframeUrl": "https://notemaker-xi.vercel.app/",
+      "locations": ["dashboard", "item-detail-tab"],
+      "context": {
+        "project": true
+      }
+    }
+  ]
+}
